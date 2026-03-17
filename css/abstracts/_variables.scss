@@ -1,0 +1,19 @@
+@use "sass:math";
+
+@function rem-calc($size) {
+  @return (math.div($size, 16)) * 1rem;
+}
+
+$max-height-img: rem-calc(60);
+
+$gutter-base: rem-calc(30);
+
+$btn-radius: rem-calc(8);
+
+$padding-left: rem-calc(100);
+
+$fix-height-img: rem-calc(150);
+
+$font-size-12: rem-calc(12);
+
+$title-font-48: rem-calc(48);

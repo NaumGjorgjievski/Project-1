@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header img {
+  max-height: 3.75rem;
+  width: auto;
+}
+
+.btn-custom {
+  border-top-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  background-color: #192b6c;
+  transition: 0.1s ease-in-out;
+}
+.btn-custom:hover {
+  color: black !important;
+  background-color: #0072ba;
+  transform: scale(1.1);
+}
+
+.custom-shadow {
+  box-shadow: 1px 5px 10px grey;
+}
+
+@media (min-width: 992px) {
+  .w-lg-75 {
+    width: 75% !important;
+  }
+}
+.carousel-item img {
+  height: 3.75rem;
+  width: 3.75rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  opacity: 0 !important;
+}
+
+.title-hieght {
+  height: 3rem;
+}
+
+.team-img {
+  height: 9.375rem;
+  width: 9.375rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.paragraph-size p {
+  font-size: 0.75rem;
+}
+
+.activiti-img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 19/8;
+}
+@media (min-width: 576px) {
+  .activiti-img {
+    aspect-ratio: 1/1;
+  }
+}
+
+@media (min-width: 576px) {
+  .w-lg-75-2 {
+    width: 75% !important;
+  }
+}
+.link-bg-custom {
+  background-color: #bcb3b3;
+}
+
+.btn-custom-submit {
+  color: white;
+  background-color: #192b6c;
+  transition: 0.1s ease-in-out;
+}
+.btn-custom-submit:hover {
+  color: black !important;
+  background-color: #0072ba;
+  transform: scale(1.1);
+}
+
+header {
+  background-image: linear-gradient(to right, rgb(0, 0, 0) 0%, rgb(0, 0, 0) 20%, rgba(0, 0, 0, 0.9) 30%, rgba(0, 0, 0, 0.7) 40%, rgba(0, 0, 0, 0.5) 60%, rgba(0, 0, 0, 0.1) 80%, rgba(0, 0, 0, 0) 100%), url("../images/banner.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,84 @@
+@use "../abstracts/variables" as var;
+
+header img {
+  max-height: var.$max-height-img;
+  width: auto;
+}
+
+.btn-custom {
+  border-top-left-radius: var.$btn-radius;
+  border-bottom-right-radius: var.$btn-radius;
+  background-color: #192b6c;
+  transition: 0.1s ease-in-out;
+
+  &:hover {
+    color: black !important;
+    background-color: #0072ba;
+    transform: scale(1.1);
+  }
+}
+
+.custom-shadow {
+  box-shadow: 1px 5px 10px grey;
+}
+
+@media (min-width: 992px) {
+  .w-lg-75 {
+    width: 75% !important;
+  }
+}
+.carousel-item img {
+  height: var.$max-height-img;
+  width: var.$max-height-img;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  opacity: 0 !important;
+}
+
+.title-hieght {
+  height: var.$title-font-48;
+}
+
+.team-img {
+  height: var.$fix-height-img;
+  width: var.$fix-height-img;
+  object-fit: cover;
+}
+
+.paragraph-size p {
+  font-size: var.$font-size-12;
+}
+
+.activiti-img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 19 / 8;
+
+  @media (min-width: 576px) {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+@media (min-width: 576px) {
+  .w-lg-75-2 {
+    width: 75% !important;
+  }
+}
+
+.link-bg-custom {
+  background-color: #bcb3b3;
+}
+
+.btn-custom-submit {
+  color: white;
+  background-color: #192b6c;
+  transition: 0.1s ease-in-out;
+
+  &:hover {
+    color: black !important;
+    background-color: #0072ba;
+    transform: scale(1.1);
+  }
+}
